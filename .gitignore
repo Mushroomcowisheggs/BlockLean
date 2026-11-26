@@ -1,0 +1,12 @@
+# Whitelist mode: ignore everything by default and track only project source files
+*
+
+!.gitignore
+!README.md
+!README.zh-CN.md
+!Block.lean
+!blocknorm.lean
+!blockfmt.lean
+!examples/
+!examples/dialect_demo.lean
+!examples/standard_demo.lean
